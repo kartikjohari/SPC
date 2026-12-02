@@ -30,6 +30,6 @@ int main()
 
     printf("After swapping: a = %d, b = %d", a, b); 
 
-    return 0; 
+    return 0;
 
 } 
